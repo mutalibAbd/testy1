@@ -1,0 +1,760 @@
+/* ============================================
+   GLOBAL RESET & BASE STYLES
+   ============================================ */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #888888;
+    background-color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s ease;
+}
+
+ul {
+    list-style: none;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-family: inherit;
+}
+
+input {
+    font-family: inherit;
+    border: none;
+    outline: none;
+}
+
+address {
+    font-style: normal;
+}
+
+/* ============================================
+   CONTAINER
+   ============================================ */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* ============================================
+   SECTION HEADERS
+   ============================================ */
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-label {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #cccccc;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: #333333;
+    line-height: 1.3;
+}
+
+/* ============================================
+   CAROUSEL COMMON STYLES
+   ============================================ */
+.carousel-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    color: #cccccc;
+    transition: color 0.3s ease;
+    flex-shrink: 0;
+}
+
+.carousel-arrow:hover {
+    color: #333333;
+}
+
+.carousel-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 40px;
+}
+
+.pagination-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #dddddd;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.pagination-dot.active {
+    background-color: #F5BC42;
+}
+
+.pagination-dot:hover {
+    background-color: #bbbbbb;
+}
+
+.pagination-dot.active:hover {
+    background-color: #F5BC42;
+}
+
+/* ============================================
+   TESTIMONIALS SECTION
+   ============================================ */
+.testimonials-section {
+    padding: 80px 0;
+    background-color: #ffffff;
+}
+
+.testimonials-carousel-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.testimonials-carousel {
+    flex: 1;
+    overflow: hidden;
+}
+
+.testimonials-track {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.testimonial-card {
+    flex: 0 0 33.333%;
+    padding: 20px 30px;
+    text-align: center;
+}
+
+.testimonial-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 15px;
+    border: 3px solid #f0f0f0;
+}
+
+.testimonial-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.testimonial-stars {
+    display: flex;
+    justify-content: center;
+    gap: 3px;
+    margin-bottom: 20px;
+}
+
+.testimonial-stars .star {
+    color: #F5BC42;
+    font-size: 14px;
+}
+
+.testimonial-quote {
+    font-style: italic;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #888888;
+    margin-bottom: 25px;
+}
+
+.testimonial-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333333;
+    margin-bottom: 5px;
+}
+
+.testimonial-subtitle {
+    font-size: 13px;
+    color: #aaaaaa;
+}
+
+/* ============================================
+   BLOG SECTION
+   ============================================ */
+.blog-section {
+    padding: 80px 0;
+    background-color: #fafafa;
+}
+
+.blog-carousel-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.blog-carousel {
+    flex: 1;
+    overflow: hidden;
+}
+
+.blog-track {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.blog-card {
+    flex: 0 0 33.333%;
+    padding: 0 15px;
+}
+
+.blog-image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+    aspect-ratio: 4 / 3;
+}
+
+.blog-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.blog-card:hover .blog-image img {
+    transform: scale(1.05);
+}
+
+.blog-content {
+    padding: 20px 5px;
+}
+
+.blog-meta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.blog-date {
+    font-size: 13px;
+    color: #aaaaaa;
+}
+
+.blog-author {
+    font-size: 13px;
+    color: #888888;
+}
+
+.blog-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #333333;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    transition: color 0.3s ease;
+}
+
+.blog-card:hover .blog-title {
+    color: #F5BC42;
+}
+
+.blog-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.blog-read-more {
+    font-size: 13px;
+    color: #888888;
+    position: relative;
+}
+
+.blog-read-more::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: #F5BC42;
+    transition: width 0.3s ease;
+}
+
+.blog-read-more:hover::after {
+    width: 100%;
+}
+
+.blog-read-more:hover {
+    color: #333333;
+}
+
+.blog-comments {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    color: #aaaaaa;
+}
+
+.blog-comments svg {
+    width: 16px;
+    height: 16px;
+}
+
+/* ============================================
+   INSTAGRAM SECTION
+   ============================================ */
+.instagram-section {
+    background-color: #ffffff;
+}
+
+.instagram-header {
+    text-align: center;
+    padding: 40px 0 30px;
+}
+
+.instagram-label {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #333333;
+    text-transform: uppercase;
+    border: 1px solid #333333;
+    padding: 8px 20px;
+}
+
+.instagram-gallery {
+    display: flex;
+    width: 100%;
+}
+
+.instagram-item {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.instagram-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    aspect-ratio: 1 / 1;
+    transition: transform 0.4s ease;
+}
+
+.instagram-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.instagram-icon {
+    transform: scale(0.8);
+    transition: transform 0.3s ease;
+}
+
+.instagram-item:hover .instagram-overlay {
+    opacity: 1;
+}
+
+.instagram-item:hover .instagram-icon {
+    transform: scale(1);
+}
+
+.instagram-item:hover img {
+    transform: scale(1.1);
+}
+
+/* ============================================
+   FOOTER SECTION
+   ============================================ */
+.footer {
+    background-color: #222222;
+    color: #999999;
+    padding-top: 80px;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer-column {
+    flex: 0 0 25%;
+    padding: 0 15px;
+    margin-bottom: 40px;
+}
+
+.footer-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+
+.footer-description {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* Social Icons */
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #333333;
+    color: #999999;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: #F5BC42;
+    color: #ffffff;
+}
+
+/* Opening Hours */
+.hours-list li {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+}
+
+.hours-list .day {
+    color: #999999;
+}
+
+.hours-list .time {
+    color: #F5BC42;
+}
+
+/* Contact Info */
+.contact-info p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.contact-phone {
+    color: #F5BC42;
+}
+
+.contact-info a {
+    color: #999999;
+    transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+    color: #F5BC42;
+}
+
+/* Newsletter */
+.newsletter-text {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.newsletter-form {
+    position: relative;
+}
+
+.newsletter-input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.newsletter-input-wrapper input {
+    width: 100%;
+    padding: 12px 50px 12px 15px;
+    background-color: #333333;
+    color: #999999;
+    font-size: 14px;
+    border-radius: 0;
+}
+
+.newsletter-input-wrapper input::placeholder {
+    color: #666666;
+}
+
+.newsletter-input-wrapper button {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    color: #F5BC42;
+    transition: color 0.3s ease;
+}
+
+.newsletter-input-wrapper button:hover {
+    color: #ffffff;
+}
+
+/* Copyright Bar */
+.copyright-bar {
+    border-top: 1px solid #333333;
+    padding: 25px 0;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.copyright-bar p {
+    font-size: 14px;
+    color: #666666;
+}
+
+.copyright-bar .heart {
+    color: #F5BC42;
+}
+
+/* ============================================
+   MEDIA QUERIES - TABLET (max-width: 992px)
+   ============================================ */
+@media (max-width: 992px) {
+    .section-title {
+        font-size: 30px;
+    }
+    
+    /* Testimonials */
+    .testimonial-card {
+        flex: 0 0 50%;
+    }
+    
+    /* Blog */
+    .blog-card {
+        flex: 0 0 50%;
+    }
+    
+    /* Instagram - 3 per row */
+    .instagram-gallery {
+        flex-wrap: wrap;
+    }
+    
+    .instagram-item {
+        flex: 0 0 33.333%;
+    }
+    
+    /* Footer - 2 columns */
+    .footer-column {
+        flex: 0 0 50%;
+    }
+}
+
+/* ============================================
+   MEDIA QUERIES - MOBILE (max-width: 768px)
+   ============================================ */
+@media (max-width: 768px) {
+    .section-header {
+        margin-bottom: 30px;
+    }
+    
+    .section-title {
+        font-size: 26px;
+    }
+    
+    /* Testimonials */
+    .testimonials-section {
+        padding: 60px 0;
+    }
+    
+    .testimonials-carousel-wrapper {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .testimonial-card {
+        flex: 0 0 100%;
+    }
+    
+    .carousel-arrow {
+        display: none;
+    }
+    
+    /* Blog */
+    .blog-section {
+        padding: 60px 0;
+    }
+    
+    .blog-carousel-wrapper {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .blog-card {
+        flex: 0 0 100%;
+    }
+    
+    /* Instagram - 2 per row */
+    .instagram-item {
+        flex: 0 0 50%;
+    }
+    
+    /* Footer */
+    .footer {
+        padding-top: 50px;
+    }
+    
+    .footer-column {
+        flex: 0 0 100%;
+        text-align: center;
+    }
+    
+    .social-icons {
+        justify-content: center;
+    }
+    
+    .hours-list li {
+        justify-content: center;
+        gap: 20px;
+    }
+}
+
+/* ============================================
+   MEDIA QUERIES - SMALL MOBILE (max-width: 500px)
+   ============================================ */
+@media (max-width: 500px) {
+    body {
+        font-size: 14px;
+    }
+    
+    .container {
+        padding: 0 10px;
+    }
+    
+    .section-title {
+        font-size: 22px;
+    }
+    
+    .section-label {
+        font-size: 10px;
+    }
+    
+    /* Testimonials */
+    .testimonials-section {
+        padding: 40px 0;
+    }
+    
+    .testimonial-card {
+        padding: 15px;
+    }
+    
+    .testimonial-quote {
+        font-size: 14px;
+    }
+    
+    /* Blog */
+    .blog-section {
+        padding: 40px 0;
+    }
+    
+    .blog-card {
+        padding: 0 10px;
+    }
+    
+    .blog-title {
+        font-size: 16px;
+    }
+    
+    /* Instagram - 2 per row on small screens */
+    .instagram-item {
+        flex: 0 0 50%;
+    }
+    
+    .instagram-label {
+        font-size: 10px;
+        padding: 6px 15px;
+    }
+    
+    /* Footer */
+    .footer {
+        padding-top: 40px;
+    }
+    
+    .footer-title {
+        font-size: 18px;
+    }
+    
+    .footer-column {
+        padding: 0 10px;
+    }
+    
+    .newsletter-input-wrapper input {
+        padding: 10px 45px 10px 12px;
+        font-size: 13px;
+    }
+    
+    .copyright-bar {
+        padding: 20px 10px;
+    }
+    
+    .copyright-bar p {
+        font-size: 12px;
+    }
+}
